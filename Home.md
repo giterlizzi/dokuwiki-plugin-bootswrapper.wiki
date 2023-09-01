@@ -1,1 +1,1 @@
-Welcome to the dokuwiki-plugin-bootswrapper wiki!
+Welcome to the dokuwiki-plugin-bootswrapper **wiki**!
